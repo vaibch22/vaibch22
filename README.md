@@ -1,5 +1,6 @@
-## Hi there 👋
-
+# Welcome!
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=2000&pause=1000&color=0A84FF&width=435&lines=Hi%2C+I'm+Vaibhav+%F0%9F%91%8B;MBA+Student;Operations+%26+Supply+Chain;Finance+Enthusiast;Learning+AI+Automation;Building+Cool+Projects)](https://git.io/typing-svg)
+## About Me
 <!--
 **vaibch22/vaibch22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
